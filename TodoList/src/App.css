@@ -1,0 +1,46 @@
+.title{
+    color: #AFA9EC;
+}
+.inputfom {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  border: 1.5px solid #AFA9EC;
+  border-radius: 12px;
+  padding: 12px;
+   margin: 1.5rem 0;
+  transition: border-color 0.2s;
+}
+.inputfom:focus-within { 
+    border-color: blueviolet;
+ }
+.input { 
+    flex: 1;
+     border: none;
+      background: transparent;
+       outline: none;
+        font-size: 13px;
+ }
+
+
+.todo {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 14px; 
+  border-radius: 10px;
+  border: 1px solid #e0e0e0; 
+  margin-bottom: 6px;
+  transition: border-color 0.15s, opacity 0.2s;
+}
+.todo:hover {
+     border-color: #AFA9EC; 
+    }
+.todo.done { 
+    opacity: 0.5; 
+    text-decoration: line-through;
+ }
+
+
+.btns {
+     display: flex; 
+     gap: 8px;
+    }
